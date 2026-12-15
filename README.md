@@ -117,7 +117,7 @@ I'm a Software Developer with professional experience in developing web applicat
   <a href="https://linkedin.com/in/arpan-dey-75696821b" target="_blank">
     <img src="https://skillicons.dev/icons?i=linkedin" width="40" height="40"/>
   </a>
-  <a href="https://instagram.com/itz_arpan32" target="_blank">
+  <a href="https://instagram.com/arpan._32" target="_blank">
     <img src="https://skillicons.dev/icons?i=instagram" width="40" height="40"/>
   </a>
   <a href="https://www.hackerrank.com/arpandey03" target="_blank">
